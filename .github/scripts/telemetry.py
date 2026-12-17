@@ -70,7 +70,7 @@ def from_events(owner: str, token: str | None) -> dict | None:
                 "Accept": "application/vnd.github+json",
                 "Authorization": f"Bearer {token}",
                 "X-GitHub-Api-Version": "2022-11-28",
-                "User-Agent": "andev0x-telemetry",
+                "User-Agent": "anxng-telemetry",
             },
         )
         try:
@@ -228,7 +228,7 @@ def main() -> int:
     now = datetime.now(timezone.utc)
     start = now.date() - timedelta(days=MAX_DAYS - 1)
 
-    owner = os.environ.get("GITHUB_REPOSITORY", "andev0x/andev0x").split("/")[0]
+    owner = os.environ.get("GITHUB_REPOSITORY", "anxng/anxng").split("/")[0]
     stats = from_events(owner, os.environ.get("GITHUB_TOKEN")) or from_git(start, MAX_DAYS)
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
