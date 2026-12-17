@@ -24,6 +24,4 @@ I optimize for clarity over cleverness and systems over shortcuts. When somethin
 <!-- icon-only metadata row: handles live in title + aria-label, no visible type -->
 <p align="left"><a href="https://anxng.github.io/" title="web — anxng.github.io" aria-label="web — anxng.github.io"><img src="assets/contact/web.svg" width="22" height="20" alt="" /></a><a href="https://hachyderm.io/@anxng" title="mastodon — @anxng@hachyderm.io" aria-label="mastodon — @anxng@hachyderm.io"><img src="assets/contact/mastodon.svg" width="40" height="20" alt="" /></a><a href="https://bsky.app/profile/anxng.bsky.social" title="bluesky — @anxng.bsky.social" aria-label="bluesky — @anxng.bsky.social"><img src="assets/contact/bluesky.svg" width="40" height="20" alt="" /></a></p>
 
-<a rel="me" href="https://hachyderm.io/@anxng">Mastodon</a>
-
 > simplicity over complexity · clarity over cleverness · systems over shortcuts
