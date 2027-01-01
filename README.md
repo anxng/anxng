@@ -3,7 +3,7 @@
 
 <img src="assets/hero.svg" width="880" alt="an ng (albert) — backend and distributed systems engineer · status: shipping" />
 
-I’m **albert**. I build backend systems that stay boring under load. Mostly **Go** and **Rust** — services, storage internals, and the tooling that keeps them observable. Distributed systems by day, terminal ergonomics by night.
+I’m **Albert**. I build backend systems that stay boring under load. Mostly **Go** and **Rust** — services, storage internals, and the tooling that keeps them observable. Distributed systems by day, terminal ergonomics by night.
 
 I optimize for clarity over cleverness and systems over shortcuts. When something is slow, I profile first and cache last.
 
